@@ -17,14 +17,14 @@ const services = [
     title: 'Website Development',
     desc: 'Professional business websites with Home, About, Services & Contact pages.',
     color: '#00d4ff',
-    price: '₹4,999',
+    price: '₹8,999',
   },
   {
     icon: FiShoppingCart,
     title: 'E-commerce Websites',
     desc: 'Sell products online with product listing, cart, and secure checkout.',
     color: '#7c3aed',
-    price: '₹9,999',
+    price: '₹14,999',
   },
   {
     icon: FiTrendingUp,
