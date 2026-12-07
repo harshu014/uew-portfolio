@@ -5,7 +5,7 @@ import { FiCheck, FiStar } from 'react-icons/fi'
 const plans = [
   {
     name: 'Website Development',
-    price: '₹4,999',
+    price: '₹8,999',
     period: 'starting',
     desc: 'Perfect for small businesses going online',
     features: [
@@ -21,7 +21,7 @@ const plans = [
   },
   {
     name: 'E-commerce Website',
-    price: '₹9,999',
+    price: '₹14,999',
     period: 'onwards',
     desc: 'Sell products online with full setup',
     features: [

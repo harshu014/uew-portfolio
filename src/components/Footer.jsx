@@ -23,9 +23,12 @@ const Footer = () => {
               We help small and medium businesses grow online by building websites, software, and
               running digital marketing. Registered business with GST and current account.
             </p>
-            <div className="flex items-center gap-2 text-sm text-white/50">
-              <FiMapPin className="text-primary" />
-              Ratan Lal Nagar, Kanpur, UP, India
+            <div className="flex items-start gap-2 text-sm text-white/50">
+              <FiMapPin className="text-primary mt-1 shrink-0" />
+              <span>
+                H82F+HR9, 940, Astralis Supertech Business Centre, Supernova, Plot No. 3, Sec-94,
+                Sector 94, Noida, Uttar Pradesh 201313
+              </span>
             </div>
           </div>
 
@@ -67,7 +70,14 @@ const Footer = () => {
           <p className="text-white/40 text-sm text-center sm:text-left">
             © {new Date().getFullYear()} United Engineering Works. All rights reserved.
           </p>
-          <div className="flex items-center gap-4">
+          <div className="flex flex-wrap items-center justify-center gap-4">
+            <a
+              href="tel:+916396013830"
+              className="text-white/50 hover:text-primary transition-colors flex items-center gap-2 text-sm"
+            >
+              <FiPhone />
+              +91 63960 13830
+            </a>
             <a
               href="tel:+917355440407"
               className="text-white/50 hover:text-primary transition-colors flex items-center gap-2 text-sm"
@@ -87,7 +97,7 @@ const Footer = () => {
         </div>
 
         <p className="text-center text-white/30 text-xs mt-6 flex items-center justify-center gap-1">
-          Made with <FiHeart className="text-red-500" /> in Kanpur, India
+          Made with <FiHeart className="text-red-500" /> in Noida, India
         </p>
       </div>
     </footer>
