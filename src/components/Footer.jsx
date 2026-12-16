@@ -2,6 +2,9 @@ import React from 'react'
 import { motion } from 'framer-motion'
 import { FiPhone, FiMapPin, FiArrowUp, FiHeart } from 'react-icons/fi'
 
+// 👇 Same logo image as Navbar
+import logo from '../assets/gigle.jpeg'
+
 const Footer = () => {
   const scrollToTop = () => window.scrollTo({ top: 0, behavior: 'smooth' })
 
@@ -10,15 +13,16 @@ const Footer = () => {
       <div className="max-w-7xl mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
           <div className="md:col-span-2">
-            <div className="flex items-center gap-3 mb-4">
-              <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-primary to-secondary flex items-center justify-center font-display font-bold text-white">
-                UEW
-              </div>
-              <div>
-                <p className="font-display font-bold text-white">UNITED ENGINEERING WORKS</p>
-                <p className="text-xs text-primary tracking-widest">IT SERVICES DIVISION</p>
-              </div>
+            {/* Logo image only — no text */}
+            <div className="relative inline-block mb-4">
+              <img
+                src={logo}
+                alt="United Engineering Works"
+                className="h-14 w-auto object-contain rounded-[15%] bg-white/10 backdrop-blur-md p-1"
+              />
+              <div className="absolute inset-0 rounded-[15%] bg-gradient-to-br from-primary to-secondary blur-md opacity-30 -z-10" />
             </div>
+
             <p className="text-white/50 text-sm max-w-md mb-4">
               We help small and medium businesses grow online by building websites, software, and
               running digital marketing. Registered business with GST and current account.
@@ -68,7 +72,7 @@ const Footer = () => {
 
         <div className="border-t border-white/10 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-white/40 text-sm text-center sm:text-left">
-            © {new Date().getFullYear()} United Engineering Works. All rights reserved.
+            © {new Date().getFullYear()} Giggles & Gadgets. All rights reserved.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4">
             <a

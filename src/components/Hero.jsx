@@ -111,7 +111,7 @@ const Hero = () => {
           transition={{ duration: 1, delay: 0.6 }}
           className="text-base sm:text-lg md:text-xl text-white/60 max-w-2xl mx-auto mb-10 font-body"
         >
-          United Engineering Works — Your trusted IT partner in Noida. We craft websites,
+          Giggles & Gadgets — Your trusted IT partner in Noida. We craft websites,
           software, and digital marketing solutions that grow your business online.
         </motion.p>
 

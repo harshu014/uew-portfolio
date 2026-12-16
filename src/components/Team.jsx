@@ -1,6 +1,6 @@
 import React, { useRef } from 'react'
 import { motion, useInView } from 'framer-motion'
-import { FiBriefcase, FiCode, FiTrendingUp, FiUser } from 'react-icons/fi'
+import { FiBriefcase, FiCode, FiShare2 } from 'react-icons/fi'
 
 const team = [
   {
@@ -22,13 +22,13 @@ const team = [
     tags: ['Web Development', 'Apps', 'Software', 'Architecture'],
   },
   {
-    name: 'Rohit',
-    role: 'Co-Founder & COO',
-    focus: 'Investment & Operations',
-    desc: 'Manages investment and operational support, ensuring projects are well-resourced and delivered on time.',
-    icon: FiTrendingUp,
-    color: '#10b981',
-    tags: ['Investment', 'Operations', 'Resource Planning'],
+    name: 'Abhinav',
+    role: 'Social Media Marketing',
+    focus: 'Social Media & Brand Growth',
+    desc: 'Handles social media strategy, content creation, and brand promotion — helping clients grow their online presence and reach.',
+    icon: FiShare2,
+    color: '#ec4899',
+    tags: ['Social Media', 'Content Strategy', 'Brand Promotion'],
   },
 ]
 
