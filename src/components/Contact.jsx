@@ -525,9 +525,9 @@ const Contact = () => {
     {
       icon: FiMail,
       label: 'Email',
-      value: 'info@unitedengineeringworks.com',
+      value: 'info@giggles&gadgets.com',
       color: '#ec4899',
-      href: 'mailto:info@unitedengineeringworks.com',
+      href: 'mailto:info@giggles&gadgets.com',
     },
     {
       icon: FiClock,
